@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="962" height="550" viewBox="0 0 962 550">
+<svg xmlns="http://www.w3.org/2000/svg" width="962" height="567" viewBox="0 0 962 567">
 <rect width="100%" height="100%" fill="#0d1117" rx="6"/>
 <g font-family="Consolas, 'Courier New', monospace" font-size="8px" xml:space="preserve">
 <text x="20" y="86.4" fill="#c9d1d9" xml:space="preserve">                             jj   ;(||jjj|k#jjjj</text>
@@ -51,27 +51,28 @@
 <g font-family="Consolas, 'Courier New', monospace" font-size="14px" xml:space="preserve">
 <text x="422" y="33"><tspan fill="#7ee787" font-weight="bold">mario@afrasinei</tspan> <tspan fill="#30363d">---------------------------------------------</tspan></text>
 <text x="422" y="50"><tspan fill="#ffa657">. OS:</tspan> <tspan fill="#484f58">......................................</tspan> <tspan fill="#c9d1d9">Windows 11, Linux</tspan></text>
-<text x="422" y="67"><tspan fill="#ffa657">. Uptime:</tspan> <tspan fill="#484f58">...............</tspan> <tspan fill="#c9d1d9">3rd year @ TU "Gheorghe Asachi" Iasi</tspan></text>
+<text x="422" y="67"><tspan fill="#ffa657">. Uptime:</tspan> <tspan fill="#484f58">...............</tspan> <tspan fill="#c9d1d9">4th year @ TU "Gheorghe Asachi" Iasi</tspan></text>
 <text x="422" y="84"><tspan fill="#ffa657">. Host:</tspan> <tspan fill="#484f58">..................</tspan> <tspan fill="#c9d1d9">Summer Intern @ Aumovio (LLM &amp; RAG)</tspan></text>
 <text x="422" y="101"><tspan fill="#ffa657">. Kernel:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#c9d1d9">Backend / Software Developer</tspan></text>
 <text x="422" y="118"><tspan fill="#ffa657">. Shell:</tspan> <tspan fill="#484f58">....................</tspan> <tspan fill="#c9d1d9">Founder of GrindIT - grindit.dev</tspan></text>
 <text x="422" y="135"><tspan fill="#ffa657">. IDE:</tspan> <tspan fill="#484f58">................................</tspan> <tspan fill="#c9d1d9">IntelliJ IDEA, VS Code</tspan></text>
-<text x="422" y="169"><tspan fill="#ffa657">. Languages.Programming:</tspan> <tspan fill="#484f58">..................</tspan> <tspan fill="#c9d1d9">Java, C++, C, Bash</tspan></text>
+<text x="422" y="169"><tspan fill="#ffa657">. Languages.Programming:</tspan> <tspan fill="#484f58">..........</tspan> <tspan fill="#c9d1d9">Java, C++, C, Python, Bash</tspan></text>
 <text x="422" y="186"><tspan fill="#ffa657">. Languages.Backend:</tspan> <tspan fill="#484f58">........</tspan> <tspan fill="#c9d1d9">Spring Boot, JPA/Hibernate, REST</tspan></text>
-<text x="422" y="203"><tspan fill="#ffa657">. Languages.Database:</tspan> <tspan fill="#484f58">....................</tspan> <tspan fill="#c9d1d9">SQL, NoSQL, MongoDB</tspan></text>
+<text x="422" y="203"><tspan fill="#ffa657">. Languages.Database:</tspan> <tspan fill="#484f58">............</tspan> <tspan fill="#c9d1d9">SQL, NoSQL, MongoDB, SQLite</tspan></text>
 <text x="422" y="220"><tspan fill="#ffa657">. Languages.Real:</tspan> <tspan fill="#484f58">............</tspan> <tspan fill="#c9d1d9">Romanian, English C1, French B2</tspan></text>
-<text x="422" y="254"><tspan fill="#ffa657">. DevOps:</tspan> <tspan fill="#484f58">...............</tspan> <tspan fill="#c9d1d9">Docker, Ansible, GitLab CI/CD, Nginx</tspan></text>
-<text x="422" y="271"><tspan fill="#ffa657">. AI:</tspan> <tspan fill="#484f58">..........................</tspan> <tspan fill="#c9d1d9">LLMs, RAG, Prompt Engineering</tspan></text>
-<text x="422" y="288"><tspan fill="#ffa657">. Patterns:</tspan> <tspan fill="#484f58">.........</tspan> <tspan fill="#c9d1d9">OOP, Clean Architecture, Design Patterns</tspan></text>
-<text x="422" y="322"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">Certifications</tspan> <tspan fill="#30363d">--------------------------------------------</tspan></text>
-<text x="422" y="339"><tspan fill="#ffa657">. Google:</tspan> <tspan fill="#484f58">......................................</tspan> <tspan fill="#c9d1d9">AI Essentials</tspan></text>
-<text x="422" y="356"><tspan fill="#ffa657">. IBM:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#c9d1d9">Generative AI for Java &amp; Spring</tspan></text>
-<text x="422" y="373"><tspan fill="#ffa657">. Yonder:</tspan> <tspan fill="#484f58">...................</tspan> <tspan fill="#c9d1d9">Journey into the World of DevOps</tspan></text>
-<text x="422" y="407"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">Contact</tspan> <tspan fill="#30363d">---------------------------------------------------</tspan></text>
-<text x="422" y="424"><tspan fill="#ffa657">. Email:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#c9d1d9">afrasineimario@gmail.com</tspan></text>
-<text x="422" y="441"><tspan fill="#ffa657">. LinkedIn:</tspan> <tspan fill="#484f58">..................................</tspan> <tspan fill="#c9d1d9">afrasinei-mario</tspan></text>
-<text x="422" y="458"><tspan fill="#ffa657">. GitHub:</tspan> <tspan fill="#484f58">.........................................</tspan> <tspan fill="#c9d1d9">mariooooo3</tspan></text>
-<text x="422" y="492"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">GitHub Stats</tspan> <tspan fill="#30363d">----------------------------------------------</tspan></text>
-<text x="422" y="509"><tspan fill="#ffa657">. Repos:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#c9d1d9">18 | Commits: 725+ | PRs: 143</tspan></text>
-<text x="422" y="526"><tspan fill="#ffa657">. Lines of Code on GitHub:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#c9d1d9">81,272</tspan></text>
+<text x="422" y="254"><tspan fill="#ffa657">. DevOps:</tspan> <tspan fill="#484f58">......</tspan> <tspan fill="#c9d1d9">Docker, Ansible, Vagrant, GitLab CI/CD, Nginx</tspan></text>
+<text x="422" y="271"><tspan fill="#ffa657">. AI:</tspan> <tspan fill="#484f58">........</tspan> <tspan fill="#c9d1d9">LLMs, RAG, Ollama, ChromaDB, Prompt Engineering</tspan></text>
+<text x="422" y="288"><tspan fill="#ffa657">. Networking:</tspan> <tspan fill="#484f58">..........</tspan> <tspan fill="#c9d1d9">TCP/UDP, TLS/mTLS, socket programming</tspan></text>
+<text x="422" y="305"><tspan fill="#ffa657">. Patterns:</tspan> <tspan fill="#484f58">.........</tspan> <tspan fill="#c9d1d9">OOP, Clean Architecture, Design Patterns</tspan></text>
+<text x="422" y="339"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">Certifications</tspan> <tspan fill="#30363d">--------------------------------------------</tspan></text>
+<text x="422" y="356"><tspan fill="#ffa657">. Google:</tspan> <tspan fill="#484f58">......................................</tspan> <tspan fill="#c9d1d9">AI Essentials</tspan></text>
+<text x="422" y="373"><tspan fill="#ffa657">. IBM:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#c9d1d9">Generative AI for Java &amp; Spring</tspan></text>
+<text x="422" y="390"><tspan fill="#ffa657">. Yonder:</tspan> <tspan fill="#484f58">...................</tspan> <tspan fill="#c9d1d9">Journey into the World of DevOps</tspan></text>
+<text x="422" y="424"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">Contact</tspan> <tspan fill="#30363d">---------------------------------------------------</tspan></text>
+<text x="422" y="441"><tspan fill="#ffa657">. Email:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#c9d1d9">afrasineimario@gmail.com</tspan></text>
+<text x="422" y="458"><tspan fill="#ffa657">. LinkedIn:</tspan> <tspan fill="#484f58">..................................</tspan> <tspan fill="#c9d1d9">afrasinei-mario</tspan></text>
+<text x="422" y="475"><tspan fill="#ffa657">. GitHub:</tspan> <tspan fill="#484f58">.........................................</tspan> <tspan fill="#c9d1d9">mariooooo3</tspan></text>
+<text x="422" y="509"><tspan fill="#30363d">-</tspan> <tspan fill="#58a6ff" font-weight="bold">GitHub Stats</tspan> <tspan fill="#30363d">----------------------------------------------</tspan></text>
+<text x="422" y="526"><tspan fill="#ffa657">. Repos:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#c9d1d9">18 | Commits: 758+ | PRs: 143</tspan></text>
+<text x="422" y="543"><tspan fill="#ffa657">. Lines of Code on GitHub:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#c9d1d9">81,272</tspan></text>
 </g></svg>
